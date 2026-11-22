@@ -5,14 +5,19 @@
     "projects": "Proyectos",
     "education": "Formación",
     "blog": "Blog",
-    "contact": "Contacto"
+    "contact": "Contacto",
+    "language": "Idioma",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú"
   },
   "hero": {
     "greeting": "Hola, soy",
     "role": "Desarrollador Full-Stack",
     "tagline": "Convierto ideas en aplicaciones web y móviles modernas, rápidas y escalables.",
     "ctaProjects": "Ver proyectos",
-    "ctaContact": "Hablemos"
+    "ctaContact": "Hablemos",
+    "downloadCV": "Descargar CV",
+    "viewProjects": "Ver Proyectos"
   },
   "about": {
     "title": "Sobre mí",

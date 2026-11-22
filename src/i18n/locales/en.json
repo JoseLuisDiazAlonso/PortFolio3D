@@ -5,14 +5,19 @@
     "projects": "Projects",
     "education": "Education",
     "blog": "Blog",
-    "contact": "Contact"
+    "contact": "Contact",
+    "language": "Language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
   },
   "hero": {
     "greeting": "Hi, I'm",
     "role": "Full-Stack Developer",
     "tagline": "I turn ideas into modern, fast and scalable web and mobile applications.",
     "ctaProjects": "View projects",
-    "ctaContact": "Let's talk"
+    "ctaContact": "Let's talk",
+    "downLoadCV": "Download CV",
+    "viewProjects": "View Projects"
   },
   "about": {
     "title": "About me",

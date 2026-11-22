@@ -1,47 +1,35 @@
 @import "tailwindcss";
-
 @theme {
-
-  /*Backgrounds*/
-  --color-bg-0:#08080c;
-  --color-bg-1:#12121a;
-
-  /*Acentos*/
-  --color-cyan:#00f5ff;
-  --color-violet:#b026ff;
-  --color-pink:#e879f9;
-
-  /*Textos*/
-  --color-text-0:#ffffff;
-  --color-text-1:#a0a8b8;
-  --color-text-2:#6b7280;
-
-  /*Tipografía*/
-  --font-display: "Poppins", sans-serif;
-  --font-body: "Inter", sans-serif;
-
-  --font-size-xs: 0.75rem;
-  --font-size-sm: 0.875rem;
-  --font-size-base: 1rem;
-  --font-size-lg: 1.125rem;
-  --font-size-xl: 1.25rem;
-  --font-size-2xl: 1.5rem;
-  --font-size-3xl: 1.875rem;
-  --font-size-4xl: 2.25rem;
-  --font-size-5xl: 3rem;
-  --font-size-6xl: 3.75rem;
+/* Fondos (negro azulado del mockup) */
+--color-ink-950: #05060a; /* fondo de página */
+--color-ink-900: #0a0c12; /* superficies: navbar, cards */
+--color-ink-800: #12151d; /* chips, hamburguesa, toggle ES/EN */
+/* Neón */
+--color-neon-cyan: #22d3ee;
+--color-neon-violet: #8b5cf6;
+/* Texto secundario (enlaces inactivos) */
+--color-muted: #94a3b8;
+/* Tipografía */
+--font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+--font-mono: "JetBrains Mono", ui-monospace, monospace;
+/* Altura del navbar → h-nav, scroll-mt-nav, pt-nav... */
+--spacing-nav: 4rem;
+/* Glow neón (logo, botón volver arriba) */
+--shadow-neon: 0 0 24px rgb(34 211 238 / 0.35);
 }
-
-  /*Gradiente principal reutilizable*/ç
-  .gradient-primary {
-    background-image: linear-gradient(to right, var(--color-cyan), var(--color-violet));
-  }
-
-  /*Utilidad "glass" reutilizable*/
-
-  .glass {
-    background-color: rgb(255, 255, 255, 0.05);
-    -webkit-backdrop-filter: blur(12px);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgb(255, 255, 255, 0.1);
-  }
+@layer base {
+html {
+scroll-behavior: smooth;
+scroll-padding-top: var(--spacing-nav); /* el navbar fijo no tapa títulos */
+}
+body {
+background-color: var(--color-ink-950);
+font-family: var(--font-sans);
+color: #f1f5f9;
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+}
+@media (prefers-reduced-motion: reduce) {
+html { scroll-behavior: auto; }
+}
+}
