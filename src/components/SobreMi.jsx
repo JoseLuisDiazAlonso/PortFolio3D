@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import CV from '../assets/media/CV_JoseLuisDiaz_20262 (1).pdf'
+import HeroScene from './HeroScene'
 
 const TECNOLOGIAS = [
   'React',
@@ -18,7 +19,7 @@ const SobreMi = () => {
 
   return (
     <section
-      id="sobre-mi"
+      id="sobre_mi"
       className="flex min-h-screen items-center border-b border-white/5 py-24"
     >
       {/**Una columna en móbil y dos columnas desde md. */}
@@ -48,7 +49,7 @@ const SobreMi = () => {
             <a
               href={CV}
               download='CV_JoseLuisDiazAlonso.pdf'
-              className="rounded-lginline-flex w-full items-center justify-center gap-2 rounded-xl
+              className="rounded-lg inline-flex w-full items-center justify-center gap-2 rounded-xl
 bg-linear-to-r from-neon-cyan to-neon-violet px-6 py-3
 font-semibold text-ink-950 shadow-neon transition hover:brightness-110
 sm:w-auto
@@ -82,8 +83,8 @@ focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neo
         </div>
 
         {/**Columna visual: placeholder estático hasta CARD-07 */}
-        <div className="mx-auto max-w-xs md:max-w-md flex aspect-square order-first md:order-none w-full max-w-md items-center justify-center rounded-3xl border border-white/10 bg-white/5 text-white/30">
-          3D
+        <div className="mx-auto max-w-xs flex order-first md:order-none w-full max-w-md items-center justify-center">
+          <HeroScene/>
         </div>
       </div>
     </section>
